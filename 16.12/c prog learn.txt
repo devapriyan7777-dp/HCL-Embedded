@@ -1,0 +1,5 @@
+String manipulation
+Regular expressions, pattern matching
+Anagram detection
+Frequency mapping concepts
+Frequency counting concepts
